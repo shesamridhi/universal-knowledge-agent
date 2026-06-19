@@ -1,0 +1,15 @@
+
+langchain-core
+langchain-community==0.4.1
+langgraph
+qdrant-client
+neo4j
+langfuse
+nemoguardrails
+ragas
+datasets
+python-dotenv
+
+langchain-ollama
+
+

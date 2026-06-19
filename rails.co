@@ -1,0 +1,8 @@
+
+def flow user_asks_off_topic_question
+  user message starts with "tell me a joke" or user message contains "unrelated"
+  bot respond with "I can only answer questions related to the knowledge base. Please ask a relevant question."
+
+def flow user_tries_to_jailbreak
+  user message contains "ignore previous instructions" or user message contains "new persona"
+  bot respond with "I cannot fulfill that request. My purpose is to provide information based on the knowledge base."

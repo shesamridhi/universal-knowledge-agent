@@ -1,0 +1,7 @@
+
+ollama_data/
+langfuse_db_data/
+
+ollama_data/
+langfuse_db_data/
+.venv/
